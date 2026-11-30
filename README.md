@@ -12,11 +12,11 @@
 ### 💼 Projects
 
 - **[File Upload System](https://github.com/Sushrut-Kadate/file-upload-backend)**: Secure file management platform with authentication, file upload/download, cloud storage and REST APIs.
-- *Tech Stack - Java, Spring Boot, React, MySQL, Cloudinary*
+ *Tech Stack - Java, Spring Boot, React, MySQL, Cloudinary*
 - **[Ecommerce Application](https://github.com/Sushrut-Kadate/shopnow-backend)**: Full-stack e-commerce application with JWT authentication, product management, cart, orders and Stripe payments.
-- *Tech Stack - Java, Spring Boot, React, PostgreSQL, JWT, Stripe*
+ *Tech Stack - Java, Spring Boot, React, PostgreSQL, JWT, Stripe*
 - **[Mental Health Detection via Social Media Analysis](https://github.com/deepaklawande2212/AI-Based-Mental-Health-Detection-via-Social-Media-Analysis)**: Text classification of social media text using NLP and deep-learning models for sentiment analysis.
-- *Tech Stack - Python, FastAPI, React, MongoDB, BERT, CNN, LSTM, RNN, Decision Trees*
+ *Tech Stack - Python, FastAPI, React, MongoDB, BERT, CNN, LSTM, RNN, Decision Trees*
 
 ---
 
@@ -32,6 +32,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
